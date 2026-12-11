@@ -114,7 +114,7 @@ The animation timeline lives in the frame loop under `# ---- timeline`: `grow` (
 ## Credits
 
 - Code: [Brands by Muse](https://www.instagram.com/brandsby.muse)
-- 3D model: add the model's name, author, and link here, as its license requires.
+- 3D model: ["Rose 3D"](https://sketchfab.com/3d-models/rose-3d-b1a5133d2af44801be6b775bb936a0e3) by [soufiane oujihi](https://sketchfab.com/soufianeoujihi), licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/). Recolored and animated in code.
 
 ## License
 
