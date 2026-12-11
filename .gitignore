@@ -1,0 +1,28 @@
+# 3D models are not redistributed - check the license of the model you use
+*.glb
+*.gltf
+*.fbx
+*.obj
+textures/
+rose.glb/
+
+# renders and output
+frames/
+*.mp4
+*.mov
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# secrets - never commit these
+.env
+*.key
