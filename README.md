@@ -4,8 +4,7 @@ A glowing blue rose that grows and blooms, rendered entirely in Python and built
 
 Made by **[Brands by Muse](https://www.instagram.com/brandsby.muse)** as a creative-coding experiment.
 
-<!-- After you upload preview.png to this repo, delete this line and uncomment the next one -->
-<!-- ![Blue Rose preview](preview.png) -->
+<p align="center"><img src="preview.png" width="320" alt="Blue Rose preview"></p>
 
 ## What it does
 
